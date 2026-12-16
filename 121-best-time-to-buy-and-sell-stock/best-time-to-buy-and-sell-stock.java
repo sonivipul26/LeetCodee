@@ -2,11 +2,11 @@ class Solution {
     public int maxProfit(int[] prices) {
         int day=prices[0];
         int profit=0;
-        for(int i=1;i<prices.length;i++){
-            if(prices[i]<day){
-                day=prices[i];
-            }else if(prices[i]-day>profit){
-                profit=prices[i]-day;
+        for(int price:prices){
+            if(price<day){
+                day=price;
+            }else if(price-day>profit){
+                profit=price-day;
             }
         }
         return profit;
